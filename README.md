@@ -1,6 +1,6 @@
 # Nimdex
 
-Nimdex provides compiler-backed symbol indexing for Nim projects through a
+Nimdex provides an *experimental* compiler-backed symbol indexing for Nim projects through a
 small command-line client and an LSP server.
 
 ## Requirements
